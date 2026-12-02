@@ -1,0 +1,506 @@
+{
+  "brand": "vivara",
+  "scraped_at": "2026-12-02T01:05:31.307563+00:00",
+  "products": [
+    {
+      "id": "vivara-brincos-51006",
+      "name": "Brinco Life Elegance Relevo em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "brincos",
+      "price": 790.0,
+      "original_price": 790.0,
+      "url": "https://www.vivara.com.br/brinco-life-elegance-relevo-em-prata-925-com-banho-de-ouro-amarelo-18k-bl00002551/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50962",
+      "name": "Anel Life Elegance Oval em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/anel-life-elegance-oval-em-prata-925-com-banho-de-ouro-amarelo-18k-al01028400/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50736",
+      "name": "Anel Life Special II em Prata 925 com Pedras Verdes e Incolores",
+      "category": "aneis",
+      "price": 650.0,
+      "original_price": 650.0,
+      "url": "https://www.vivara.com.br/anel-life-special-iii-em-prata-925-com-cristal-verde-e-pedras-incolores-al01016900/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-22916",
+      "name": "Anel Life Pavê em Prata 925 com Pedras Rosas",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/anel-life-pave-em-prata-925-com-pedras-rosas-al00085400/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50731",
+      "name": "Anel Life Special II em Prata 925 com Pedras Vermelhas e Incolores",
+      "category": "aneis",
+      "price": 650.0,
+      "original_price": 650.0,
+      "url": "https://www.vivara.com.br/anel-life-special-iii-em-prata-925-com-cristal-vermelho-e-pedras-incolores-al01016800/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-22917",
+      "name": "Anel Life Pavê em Prata 925 com Pedras Verdes",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/anel-life-pave-prata-verde-al00085700/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50961",
+      "name": "Anel Life Elegance Oval em Prata 925",
+      "category": "aneis",
+      "price": 590.0,
+      "original_price": 590.0,
+      "url": "https://www.vivara.com.br/anel-life-elegance-oval-em-prata-925-al01028200/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50960",
+      "name": "Anel Life Elegance Relevo em Prata 925",
+      "category": "aneis",
+      "price": 590.0,
+      "original_price": 590.0,
+      "url": "https://www.vivara.com.br/anel-life-elegance-relevo-em-prata-925-al01028300/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-26640",
+      "name": "Argola Life Pavê em Prata 925 com Pedras Azuis, 12mm",
+      "category": "brincos",
+      "price": 590.0,
+      "original_price": 590.0,
+      "url": "https://www.vivara.com.br/argola-life-pave-azul-12-mm-bl00000312/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-50718",
+      "name": "Brinco Life Special II em Prata 925 com Pedras Azuis e Incolores",
+      "category": "brincos",
+      "price": 990.0,
+      "original_price": 990.0,
+      "url": "https://www.vivara.com.br/brinco-argola-life-special-iii-em-prata-925-com-cristal-azul-e-pedras-incolores-bl00002094/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-49813",
+      "name": "Relógio Akium Feminino Prata e Verde",
+      "category": "relogios",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/relogio-akium-feminino-prata-e-verde-ak00003036/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-26647",
+      "name": "Argola Life Pavê em Prata 925 com Pedras Azuis, 18mm",
+      "category": "brincos",
+      "price": 790.0,
+      "original_price": 790.0,
+      "url": "https://www.vivara.com.br/argola-life-pave-azul-claro-18-mm-bl00000319/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-26660",
+      "name": "Argola Life Pavê em Prata 925 com Pedras Verdes, 25mm",
+      "category": "brincos",
+      "price": 890.0,
+      "original_price": 890.0,
+      "url": "https://www.vivara.com.br/argola-life-pave-verde-25-mm-bl00000331/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-26656",
+      "name": "Argola Life Pavê I em Prata 925 com Pedras Azuis, 25mm",
+      "category": "brincos",
+      "price": 890.0,
+      "original_price": 890.0,
+      "url": "https://www.vivara.com.br/argola-life-pave-azul-25-mm-bl00000328/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-26654",
+      "name": "Argola Life Pavê II em Prata 925 com Pedras Azuis, 25mm",
+      "category": "brincos",
+      "price": 890.0,
+      "original_price": 890.0,
+      "url": "https://www.vivara.com.br/argola-life-pave-azul-claro-25-mm-bl00000327/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-32116",
+      "name": "Coleira Life for Pets Marrom GG",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/coleira-life-for-pets-marrom-gg-kl00000011/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47140",
+      "name": "Anel Life Love Locker Coração em Liga Rosé com Banho de Ouro Rosé 18k e Pedras Rosas e Incolores",
+      "category": "aneis",
+      "price": 550.0,
+      "original_price": 550.0,
+      "url": "https://www.vivara.com.br/anel-life-love-locker-coracao-liga-rose-cravejado-al00906600/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-22336",
+      "name": "Anel Color em Prata 925 com Rodolita e Topázios",
+      "category": "aneis",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/anel-color-em-prata-925-com-rodolita-e-topazios-an00052635/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-22338",
+      "name": "Anel Color em Prata 925 com Prasiolita e Topázios Incolores",
+      "category": "aneis",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/anel-color-em-prata-925-com-prasiolita-e-topazios-incolores-an00052638/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47151",
+      "name": "Aliança Life Basic em Prata 925, 4 mm",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/alianca-life-textura-prata-4mm-al00903900/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49640",
+      "name": "Anel Life Azure em Prata 925 com Pedras Azuis e Incolores",
+      "category": "aneis",
+      "price": 850.0,
+      "original_price": 850.0,
+      "url": "https://www.vivara.com.br/anel-life-azure-prata-cristal-al01020800/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50478",
+      "name": "Aliança Life Basic em Prata 925, 4mm",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/alianca-life-slim-em-prata-925/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49639",
+      "name": "Anel Life Azure em Prata 925 com Pedras Azuis",
+      "category": "aneis",
+      "price": 850.0,
+      "original_price": 850.0,
+      "url": "https://www.vivara.com.br/anel-life-azure-prata-cristal-al01020700/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49787",
+      "name": "Anel Ópera em Prata 925 com Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/anel-opera-em-prata-925-com-ouro-amarelo-18k-an00054688/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49774",
+      "name": "Anel Sonata em Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 4750.0,
+      "original_price": 4750.0,
+      "url": "https://www.vivara.com.br/anel-sonata-em-ouro-amarelo-18k-an00054602/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49282",
+      "name": "Anel Mykonos em Prata 925 e Ouro Amarelo 18k com Diamantes 0,09 ct",
+      "category": "aneis",
+      "price": 3750.0,
+      "original_price": 3750.0,
+      "url": "https://www.vivara.com.br/anel-mykonos-em-prata-925-com-ouro-amarelo-18k-e-diamantes-an00053510/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-56836",
+      "name": "Relógio Calvin Klein Sculpted Essentials Feminino em Aço Prateado e Dourado 25100215",
+      "category": "relogios",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/relogio-calvin-klein-sculpted-essentials-feminino-em-aco-prateado-e-dourado-25100215-ck00000496/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49780",
+      "name": "Anel Sonata em Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 10350.0,
+      "original_price": 10350.0,
+      "url": "https://www.vivara.com.br/anel-sonata-em-ouro-amarelo-18k-an00054649/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-51663",
+      "name": "Argola Cores em Ouro Amarelo 18k com Citrino e Safiras Incolores, 12,3mm",
+      "category": "brincos",
+      "price": 4150.0,
+      "original_price": 4150.0,
+      "url": "https://www.vivara.com.br/brinco-argola-cores-em-ouro-amarelo-18k-com-citrino-e-safiras-incolores-br00050206/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50675",
+      "name": "Anel Square em Ouro Branco 18k com Diamantes",
+      "category": "aneis",
+      "price": 10850.0,
+      "original_price": 10850.0,
+      "url": "https://www.vivara.com.br/anel-square-em-ouro-branco-18k-com-diamantes-an00054756/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-56485",
+      "name": "Aliança Life Basic em Prata 925, 4mm",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/alianca-life-essencia-em-prata-925-4mm-al09045700/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49281",
+      "name": "Anel Mykonos em Prata 925 e Ouro Amarelo 18k com Diamantes 0,22 ct",
+      "category": "aneis",
+      "price": 4290.0,
+      "original_price": 4290.0,
+      "url": "https://www.vivara.com.br/anel-mykonos-em-prata-925-com-ouro-amarelo-18k-e-diamantes-an00053506/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-45045",
+      "name": "Anel Marine em Prata 925 com Peridotos e Topázios Incolores",
+      "category": "aneis",
+      "price": 990.0,
+      "original_price": 990.0,
+      "url": "https://www.vivara.com.br/anel-marine-em-prata-925-com-peridoto-e-topazios-an00053388/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-48465",
+      "name": "Anel V Love em Ouro Rosé 18k com Diamantes Brown",
+      "category": "aneis",
+      "price": 13950.0,
+      "original_price": 13950.0,
+      "url": "https://www.vivara.com.br/anel-v-love-em-ouro-rose-18k-com-diamantes-brown-an00054498/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47644",
+      "name": "Caneta Esferográfica Vivara Rosé Gold",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-rose-gold-ca00002366/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-48468",
+      "name": "Anel V Love em Ouro Rosé 18k com Diamantes Brown 0,67ct, 8,7mm",
+      "category": "aneis",
+      "price": 23090.0,
+      "original_price": 23090.0,
+      "url": "https://www.vivara.com.br/anel-v-love-em-ouro-rose-18k-com-diamantes-brown-an00054499/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-48383",
+      "name": "Anel V Love em Ouro Rosé 18k com Diamantes Brown, 5,8mm",
+      "category": "aneis",
+      "price": 7850.0,
+      "original_price": 7850.0,
+      "url": "https://www.vivara.com.br/anel-v-love-em-ouro-rose-18k-com-diamantes-brown-an00054243/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-44410",
+      "name": "Anel Life Glam III Prata Cravejado Incolor",
+      "category": "aneis",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/anel-life-glam-iii-prata-cravejado-incolor-al00705600/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-45039",
+      "name": "Anel Orvalho em Prata 925 com Prasiolita e Topázio Incolor",
+      "category": "aneis",
+      "price": 1150.0,
+      "original_price": 1150.0,
+      "url": "https://www.vivara.com.br/anel-orvalho-em-prata-925-com-prasiolita-e-topazio-incolor-an00053329/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47153",
+      "name": "Aliança Life Quadrada em Prata 925 com Zircônia Incolor, 3.5mm",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/alianca-life-quadrada-prata-cravejada-35mm-al00606000/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49075",
+      "name": "Anel Life Love Corações em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/anel-life-love-iv-coracoes-prata-com-banho-ouro-amarelo-al00913100/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-colares_pingentes-51311",
+      "name": "Colar de Pérolas Life em Prata 925 com Pedras Incolores",
+      "category": "colares_pingentes",
+      "price": 1690.0,
+      "original_price": 1690.0,
+      "url": "https://www.vivara.com.br/colar-de-perolas-life-em-prata-925-com-pedras-incolores-cl00002033/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-55091",
+      "name": "Anel em Prata 925 com Quartzo Rosa e Topázios Incolores",
+      "category": "aneis",
+      "price": 1050.0,
+      "original_price": 1050.0,
+      "url": "https://www.vivara.com.br/anel-em-prata-925-com-quartzo-rosa-e-topazios-incolores-an00055914/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-pulseiras-51054",
+      "name": "Pulseira Life Celebration em Prata 925 com Pedras Incolores",
+      "category": "pulseiras",
+      "price": 1990.0,
+      "original_price": 1990.0,
+      "url": "https://www.vivara.com.br/pulseira-life-celebration-em-prata-925-com-pedras-incolores-pl00001899/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-55083",
+      "name": "Anel em Prata 925 com Ametista e Topázios Incolores",
+      "category": "aneis",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/anel-em-prata-925-com-ametista-e-topazios-incolores-an00055913/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49283",
+      "name": "Anel Mykonos em Prata 925 e Ouro Amarelo 18k com Diamantes 0,19 ct",
+      "category": "aneis",
+      "price": 4890.0,
+      "original_price": 4890.0,
+      "url": "https://www.vivara.com.br/anel-mykonos-em-prata-925-com-ouro-amarelo-18k-e-diamantes-an00054007/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-22337",
+      "name": "Anel Color em Prata 925 com Citrino e Topázios Incolores",
+      "category": "aneis",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/anel-color-em-prata-925-com-citrino-e-topazios-an00052636/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-brincos-49243",
+      "name": "Brinco Mykonos em Prata e Ouro Amarelo 18k com Diamantes 0,16 ct",
+      "category": "brincos",
+      "price": 5550.0,
+      "original_price": 5550.0,
+      "url": "https://www.vivara.com.br/brinco-mykonos-em-prata-com-ouro-amarelo-18k-e-diamantes-br00049912/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-46007",
+      "name": "Caneta Esferográfica Vivara Bordô",
+      "category": "aneis",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-bordo-ca00002342/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-54348",
+      "name": "Anel Life Galaxy Coração em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 490.0,
+      "original_price": 490.0,
+      "url": "https://www.vivara.com.br/anel-life-galaxy-ii-coracao-em-prata-925-com-banho-de-ouro-amarelo-18k-al01027600/p",
+      "material": "ouro",
+      "in_stock": true
+    }
+  ]
+}

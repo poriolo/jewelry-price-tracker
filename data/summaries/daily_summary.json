@@ -23806,5 +23806,98 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "brands": {
+      "pandora": {},
+      "vivara": {
+        "brincos": {
+          "ouro": {
+            "avg_price": 3496.67,
+            "median": 4150.0,
+            "count": 3
+          },
+          "prata": {
+            "avg_price": 840.0,
+            "median": 890.0,
+            "count": 6
+          }
+        },
+        "aneis": {
+          "ouro": {
+            "avg_price": 5828.67,
+            "median": 4290.0,
+            "count": 15
+          },
+          "prata": {
+            "avg_price": 701.0,
+            "median": 670.0,
+            "count": 20
+          },
+          "outros": {
+            "avg_price": 370.0,
+            "median": 370.0,
+            "count": 2
+          }
+        },
+        "relogios": {
+          "prata": {
+            "avg_price": 690.0,
+            "median": 690.0,
+            "count": 1
+          },
+          "outros": {
+            "avg_price": 1250.0,
+            "median": 1250.0,
+            "count": 1
+          }
+        },
+        "colares_pingentes": {
+          "prata": {
+            "avg_price": 1690.0,
+            "median": 1690.0,
+            "count": 1
+          }
+        },
+        "pulseiras": {
+          "prata": {
+            "avg_price": 1990.0,
+            "median": 1990.0,
+            "count": 1
+          }
+        }
+      },
+      "monte_carlo": {
+        "aneis": {
+          "all": {
+            "avg_price": 4132.87,
+            "median": 1890.0,
+            "count": 565
+          }
+        },
+        "brincos": {
+          "all": {
+            "avg_price": 3950.77,
+            "median": 2490.0,
+            "count": 588
+          }
+        },
+        "colares": {
+          "all": {
+            "avg_price": 1418.95,
+            "median": 1080.0,
+            "count": 169
+          }
+        },
+        "pulseiras": {
+          "all": {
+            "avg_price": 3586.83,
+            "median": 2120.0,
+            "count": 221
+          }
+        }
+      }
+    }
   }
 ]
