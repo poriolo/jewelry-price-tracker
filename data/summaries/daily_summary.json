@@ -23899,5 +23899,98 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "brands": {
+      "vivara": {
+        "brincos": {
+          "ouro": {
+            "avg_price": 790.0,
+            "median": 790.0,
+            "count": 1
+          },
+          "prata": {
+            "avg_price": 890.0,
+            "median": 890.0,
+            "count": 1
+          }
+        },
+        "aneis": {
+          "ouro": {
+            "avg_price": 2878.89,
+            "median": 650.0,
+            "count": 9
+          },
+          "prata": {
+            "avg_price": 645.0,
+            "median": 520.0,
+            "count": 24
+          },
+          "outros": {
+            "avg_price": 406.0,
+            "median": 390.0,
+            "count": 5
+          }
+        },
+        "relogios": {
+          "outros": {
+            "avg_price": 1250.0,
+            "median": 1250.0,
+            "count": 4
+          },
+          "prata": {
+            "avg_price": 690.0,
+            "median": 690.0,
+            "count": 1
+          }
+        },
+        "pulseiras": {
+          "ouro": {
+            "avg_price": 890.0,
+            "median": 890.0,
+            "count": 2
+          }
+        },
+        "colares_pingentes": {
+          "prata": {
+            "avg_price": 280.0,
+            "median": 280.0,
+            "count": 2
+          }
+        }
+      },
+      "pandora": {},
+      "monte_carlo": {
+        "aneis": {
+          "all": {
+            "avg_price": 4983.54,
+            "median": 2430.0,
+            "count": 606
+          }
+        },
+        "brincos": {
+          "all": {
+            "avg_price": 4663.32,
+            "median": 2990.0,
+            "count": 628
+          }
+        },
+        "colares": {
+          "all": {
+            "avg_price": 2011.91,
+            "median": 1380.0,
+            "count": 211
+          }
+        },
+        "pulseiras": {
+          "all": {
+            "avg_price": 3456.85,
+            "median": 2120.0,
+            "count": 213
+          }
+        }
+      }
+    }
   }
 ]
