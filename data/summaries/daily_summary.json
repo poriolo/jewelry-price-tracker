@@ -24322,5 +24322,84 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "brands": {
+      "pandora": {},
+      "vivara": {
+        "aneis": {
+          "prata": {
+            "avg_price": 544.55,
+            "median": 450.0,
+            "count": 22
+          },
+          "ouro": {
+            "avg_price": 538.0,
+            "median": 490.0,
+            "count": 5
+          },
+          "outros": {
+            "avg_price": 424.55,
+            "median": 390.0,
+            "count": 11
+          }
+        },
+        "relogios": {
+          "outros": {
+            "avg_price": 1250.0,
+            "median": 1250.0,
+            "count": 4
+          },
+          "prata": {
+            "avg_price": 690.0,
+            "median": 690.0,
+            "count": 2
+          }
+        },
+        "colares_pingentes": {
+          "prata": {
+            "avg_price": 266.67,
+            "median": 240.0,
+            "count": 3
+          },
+          "ouro": {
+            "avg_price": 290.0,
+            "median": 290.0,
+            "count": 1
+          }
+        }
+      },
+      "monte_carlo": {
+        "aneis": {
+          "all": {
+            "avg_price": 4980.08,
+            "median": 2430.0,
+            "count": 606
+          }
+        },
+        "brincos": {
+          "all": {
+            "avg_price": 4503.26,
+            "median": 2990.0,
+            "count": 623
+          }
+        },
+        "colares": {
+          "all": {
+            "avg_price": 1991.15,
+            "median": 1370.0,
+            "count": 210
+          }
+        },
+        "pulseiras": {
+          "all": {
+            "avg_price": 3461.88,
+            "median": 2350.0,
+            "count": 213
+          }
+        }
+      }
+    }
   }
 ]
