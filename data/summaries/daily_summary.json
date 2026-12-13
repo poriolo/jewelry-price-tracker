@@ -24768,5 +24768,103 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "brands": {
+      "pandora": {},
+      "vivara": {
+        "aneis": {
+          "prata": {
+            "avg_price": 521.11,
+            "median": 450.0,
+            "count": 18
+          },
+          "ouro": {
+            "avg_price": 4140.0,
+            "median": 4140.0,
+            "count": 2
+          },
+          "outros": {
+            "avg_price": 400.0,
+            "median": 390.0,
+            "count": 8
+          }
+        },
+        "relogios": {
+          "outros": {
+            "avg_price": 1178.89,
+            "median": 1250.0,
+            "count": 9
+          },
+          "prata": {
+            "avg_price": 690.0,
+            "median": 690.0,
+            "count": 2
+          },
+          "ouro": {
+            "avg_price": 2650.0,
+            "median": 2650.0,
+            "count": 1
+          }
+        },
+        "pulseiras": {
+          "prata": {
+            "avg_price": 950.0,
+            "median": 950.0,
+            "count": 2
+          }
+        },
+        "colares_pingentes": {
+          "prata": {
+            "avg_price": 1350.0,
+            "median": 1350.0,
+            "count": 2
+          }
+        },
+        "brincos": {
+          "prata": {
+            "avg_price": 390.0,
+            "median": 390.0,
+            "count": 2
+          },
+          "ouro": {
+            "avg_price": 890.0,
+            "median": 890.0,
+            "count": 1
+          }
+        }
+      },
+      "monte_carlo": {
+        "aneis": {
+          "all": {
+            "avg_price": 4964.83,
+            "median": 2430.0,
+            "count": 606
+          }
+        },
+        "brincos": {
+          "all": {
+            "avg_price": 4612.89,
+            "median": 2990.0,
+            "count": 628
+          }
+        },
+        "colares": {
+          "all": {
+            "avg_price": 1859.72,
+            "median": 1360.0,
+            "count": 211
+          }
+        },
+        "pulseiras": {
+          "all": {
+            "avg_price": 3411.22,
+            "median": 2390.0,
+            "count": 213
+          }
+        }
+      }
+    }
   }
 ]
