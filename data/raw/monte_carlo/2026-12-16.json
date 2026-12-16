@@ -1,6 +1,6 @@
 {
   "brand": "monte_carlo",
-  "scraped_at": "2026-12-16T01:57:41.271669+00:00",
+  "scraped_at": "2026-12-16T16:44:43.219415+00:00",
   "products": [
     {
       "id": "monte_carlo-aneis-45571",
@@ -1106,7 +1106,7 @@
       "id": "monte_carlo-aneis-43188",
       "name": "Anel Oval com Quartzo Verde e Topázio em Prata 925",
       "category": "aneis",
-      "price": 732.0,
+      "price": 854.0,
       "original_price": 1220.0,
       "url": "https://secure.montecarlo.com.br/anelaquarela-prata-nim039418/p",
       "material": null,
@@ -6676,7 +6676,7 @@
       "id": "monte_carlo-brincos-43191",
       "name": "Brinco Oval com Quartzo Verde em Prata 925",
       "category": "brincos",
-      "price": 516.0,
+      "price": 602.0,
       "original_price": 860.0,
       "url": "https://secure.montecarlo.com.br/brincoaquarela-prata-nim039427/p",
       "material": null,
@@ -13523,6 +13523,16 @@
       "in_stock": true
     },
     {
+      "id": "monte_carlo-colares-41041",
+      "name": "Colar Floral Garden em Prata 925 com Banho de Ouro Amarelo 18K com Pedras Coloridas - 50 cm",
+      "category": "colares",
+      "price": 693.0,
+      "original_price": 990.0,
+      "url": "https://secure.montecarlo.com.br/colargarden-nim035859/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
       "id": "monte_carlo-colares-40342",
       "name": "Colar Imperatriz em Prata 925 com Ágata Verde e Topázio Incolor - 40 cm",
       "category": "colares",
@@ -13593,16 +13603,6 @@
       "in_stock": true
     },
     {
-      "id": "monte_carlo-colares-42905",
-      "name": "Colar Grace em Prata 925 com Pérola e Topázio Incolor - 50 cm",
-      "category": "colares",
-      "price": 594.0,
-      "original_price": 990.0,
-      "url": "https://secure.montecarlo.com.br/colargrace-nim038673/p",
-      "material": null,
-      "in_stock": true
-    },
-    {
       "id": "monte_carlo-colares-42419",
       "name": "Colar de Pérolas 4-4.5mm Moonlight com Ouro Amarelo 18k  - 47,5 cm",
       "category": "colares",
@@ -13619,26 +13619,6 @@
       "price": 833.0,
       "original_price": 1190.0,
       "url": "https://secure.montecarlo.com.br/colarsavoy-nim036605/p",
-      "material": null,
-      "in_stock": true
-    },
-    {
-      "id": "monte_carlo-colares-41041",
-      "name": "Colar Floral Garden em Prata 925 com Banho de Ouro Amarelo 18K com Pedras Coloridas - 50 cm",
-      "category": "colares",
-      "price": 693.0,
-      "original_price": 990.0,
-      "url": "https://secure.montecarlo.com.br/colargarden-nim035859/p",
-      "material": null,
-      "in_stock": true
-    },
-    {
-      "id": "monte_carlo-colares-40878",
-      "name": "Colar Harmonia em Prata 925 com Pérola e Topázio Azul - 45 cm",
-      "category": "colares",
-      "price": 693.0,
-      "original_price": 990.0,
-      "url": "https://secure.montecarlo.com.br/colarharmonia-nim034673/p",
       "material": null,
       "in_stock": true
     },
@@ -13689,6 +13669,16 @@
       "price": 712.0,
       "original_price": 890.0,
       "url": "https://secure.montecarlo.com.br/colarevidencia-nim039681/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "monte_carlo-colares-43221",
+      "name": "Colar Curvas Elementos em Prata 925 e Topázio - 45cm",
+      "category": "colares",
+      "price": 973.0,
+      "original_price": 1390.0,
+      "url": "https://secure.montecarlo.com.br/colarelementos-nim039385/p",
       "material": null,
       "in_stock": true
     },
@@ -13769,6 +13759,16 @@
       "price": 693.0,
       "original_price": 990.0,
       "url": "https://secure.montecarlo.com.br/colargarden-nim035860/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "monte_carlo-colares-40878",
+      "name": "Colar Harmonia em Prata 925 com Pérola e Topázio Azul - 45 cm",
+      "category": "colares",
+      "price": 693.0,
+      "original_price": 990.0,
+      "url": "https://secure.montecarlo.com.br/colarharmonia-nim034673/p",
       "material": null,
       "in_stock": true
     },
@@ -13913,6 +13913,16 @@
       "in_stock": true
     },
     {
+      "id": "monte_carlo-colares-44489",
+      "name": "Colar Summer em Ouro Amarelo 18K com Citrino, Esmeralda, Topázio Sky, Topázio London e Turmalina",
+      "category": "colares",
+      "price": 8290.0,
+      "original_price": 8290.0,
+      "url": "https://secure.montecarlo.com.br/colarsummer-nim040157/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
       "id": "monte_carlo-colares-44053",
       "name": "Colar de Pérolas 3-3.5mm Moonlight com Ouro Amarelo 18k  - 47,5 cm",
       "category": "colares",
@@ -13973,32 +13983,12 @@
       "in_stock": true
     },
     {
-      "id": "monte_carlo-colares-43221",
-      "name": "Colar Curvas Elementos em Prata 925 e Topázio - 45cm",
-      "category": "colares",
-      "price": 973.0,
-      "original_price": 1390.0,
-      "url": "https://secure.montecarlo.com.br/colarelementos-nim039385/p",
-      "material": null,
-      "in_stock": true
-    },
-    {
       "id": "monte_carlo-colares-42996",
       "name": "Colar Curvas Elementos em Prata 925 e Curvas - 45cm",
       "category": "colares",
       "price": 693.0,
       "original_price": 990.0,
       "url": "https://secure.montecarlo.com.br/colarelementos-nim038684/p",
-      "material": null,
-      "in_stock": true
-    },
-    {
-      "id": "monte_carlo-colares-42982",
-      "name": "Colar Gravata Explosão em Prata 925 com Banho de Ouro Amarelo 18K com Topázio Incolor - 50 cm",
-      "category": "colares",
-      "price": 833.0,
-      "original_price": 1190.0,
-      "url": "https://secure.montecarlo.com.br/colarexplosao-nim038051/p",
       "material": null,
       "in_stock": true
     },
@@ -16003,12 +15993,12 @@
       "in_stock": true
     },
     {
-      "id": "monte_carlo-pulseiras-45408",
-      "name": "Pulseira Malha Veneziana Brave Masculina em Aço - 21,5 cm",
-      "category": "pulseiras",
-      "price": 240.0,
-      "original_price": 340.0,
-      "url": "https://secure.montecarlo.com.br/pulseirabrave-nim042648/p",
+      "id": "monte_carlo-colares-30713",
+      "name": "Colar com Quartzo Rosa e Safira em Prata 925",
+      "category": "colares",
+      "price": 1040.0,
+      "original_price": 2080.0,
+      "url": "https://secure.montecarlo.com.br/colarorquidea-nim019647/p",
       "material": null,
       "in_stock": true
     },
@@ -18499,6 +18489,16 @@
       "price": 3770.0,
       "original_price": 3770.0,
       "url": "https://secure.montecarlo.com.br/pulseirababy-nim009117/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "monte_carlo-pulseiras-23817",
+      "name": "Pulseira Infantil Esferas em Ouro Amarelo 18k - 13cm",
+      "category": "pulseiras",
+      "price": 3910.0,
+      "original_price": 4890.0,
+      "url": "https://secure.montecarlo.com.br/pulseirababy-nim009116/p",
       "material": null,
       "in_stock": true
     }
