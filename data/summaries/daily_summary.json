@@ -25055,5 +25055,96 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "brands": {
+      "pandora": {},
+      "vivara": {
+        "aneis": {
+          "prata": {
+            "avg_price": 593.08,
+            "median": 590.0,
+            "count": 13
+          },
+          "ouro": {
+            "avg_price": 590.0,
+            "median": 490.0,
+            "count": 3
+          },
+          "outros": {
+            "avg_price": 372.0,
+            "median": 390.0,
+            "count": 10
+          }
+        },
+        "relogios": {
+          "prata": {
+            "avg_price": 723.33,
+            "median": 690.0,
+            "count": 3
+          },
+          "outros": {
+            "avg_price": 1044.55,
+            "median": 990.0,
+            "count": 11
+          },
+          "ouro": {
+            "avg_price": 890.0,
+            "median": 890.0,
+            "count": 2
+          }
+        },
+        "pulseiras": {
+          "prata": {
+            "avg_price": 1020.0,
+            "median": 1020.0,
+            "count": 2
+          }
+        },
+        "colares_pingentes": {
+          "ouro": {
+            "avg_price": 290.0,
+            "median": 290.0,
+            "count": 2
+          },
+          "prata": {
+            "avg_price": 290.0,
+            "median": 290.0,
+            "count": 1
+          }
+        }
+      },
+      "monte_carlo": {
+        "aneis": {
+          "all": {
+            "avg_price": 4421.01,
+            "median": 1792.0,
+            "count": 606
+          }
+        },
+        "brincos": {
+          "all": {
+            "avg_price": 4283.08,
+            "median": 2562.0,
+            "count": 633
+          }
+        },
+        "colares": {
+          "all": {
+            "avg_price": 1508.51,
+            "median": 1190.0,
+            "count": 207
+          }
+        },
+        "pulseiras": {
+          "all": {
+            "avg_price": 3293.61,
+            "median": 2016.0,
+            "count": 215
+          }
+        }
+      }
+    }
   }
 ]

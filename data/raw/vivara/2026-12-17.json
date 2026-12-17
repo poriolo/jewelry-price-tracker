@@ -1,0 +1,506 @@
+{
+  "brand": "vivara",
+  "scraped_at": "2026-12-17T12:18:26.866386+00:00",
+  "products": [
+    {
+      "id": "vivara-aneis-50960",
+      "name": "Anel Life Elegance Relevo em Prata 925",
+      "category": "aneis",
+      "price": 590.0,
+      "original_price": 590.0,
+      "url": "https://www.vivara.com.br/anel-life-elegance-relevo-em-prata-925-al01028300/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-50961",
+      "name": "Anel Life Elegance Oval em Prata 925",
+      "category": "aneis",
+      "price": 590.0,
+      "original_price": 590.0,
+      "url": "https://www.vivara.com.br/anel-life-elegance-oval-em-prata-925-al01028200/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-49847",
+      "name": "Relógio Life Realizações Feminino Prata",
+      "category": "relogios",
+      "price": 790.0,
+      "original_price": 790.0,
+      "url": "https://www.vivara.com.br/relogio-life-realizacoes-feminino-prata-li00000060/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-49124",
+      "name": "Relógio Life Sucesso Feminino Aço Prateado e Rosé",
+      "category": "relogios",
+      "price": 790.0,
+      "original_price": 790.0,
+      "url": "https://www.vivara.com.br/relogio-life-feminino-aco-prateado-e-rose-li00000028/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47142",
+      "name": "Anel Life Love Locker Coração em Liga Rosé com Banho de Ouro Rosé 18k e Pedras Rosas e Incolores",
+      "category": "aneis",
+      "price": 890.0,
+      "original_price": 890.0,
+      "url": "https://www.vivara.com.br/anel-life-love-locker-liga-rose-cravejado-al00906300/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-53107",
+      "name": "Relógio Tommy Hilfiger Oceanic Masculino em Borracha Preta 1792201",
+      "category": "relogios",
+      "price": 990.0,
+      "original_price": 990.0,
+      "url": "https://www.vivara.com.br/relogio-tommy-hilfiger-masculino-borracha-preto-1792201-to00005001/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-48310",
+      "name": "Relógio Tommy Hilfiger Simone Feminino em Borracha Preta 1782688",
+      "category": "relogios",
+      "price": 990.0,
+      "original_price": 990.0,
+      "url": "https://www.vivara.com.br/relogio-tommy-hilfiger-feminino-borracha-preto-1782688-to00004712/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49640",
+      "name": "Anel Life Azure em Prata 925 com Pedras Azuis e Incolores",
+      "category": "aneis",
+      "price": 850.0,
+      "original_price": 850.0,
+      "url": "https://www.vivara.com.br/anel-life-azure-prata-cristal-al01020800/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-56836",
+      "name": "Relógio Calvin Klein Sculpted Essentials Feminino em Aço Prateado e Dourado 25100215",
+      "category": "relogios",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/relogio-calvin-klein-sculpted-essentials-feminino-em-aco-prateado-e-dourado-25100215-ck00000496/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49639",
+      "name": "Anel Life Azure em Prata 925 com Pedras Azuis",
+      "category": "aneis",
+      "price": 850.0,
+      "original_price": 850.0,
+      "url": "https://www.vivara.com.br/anel-life-azure-prata-cristal-al01020700/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-56842",
+      "name": "Relógio Calvin Klein Sculpted Essentials Feminino em Aço Dourado 25100214",
+      "category": "relogios",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/relogio-calvin-klein-sculpted-essentials-feminino-em-aco-dourado-25100214-ck00000497/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-46005",
+      "name": "Caneta Esferográfica Vivara Azul Marinho",
+      "category": "aneis",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-azul-marinho-ca00002340/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-53385",
+      "name": "Anel Life Místico Alma de Ondas em Prata 925 com Pedras Incolores",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/anel-mistico-alma-de-ondas-em-prata-925-com-pedras-incolores-al01026800/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-54348",
+      "name": "Anel Life Galaxy Coração em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "aneis",
+      "price": 490.0,
+      "original_price": 490.0,
+      "url": "https://www.vivara.com.br/anel-life-galaxy-ii-coracao-em-prata-925-com-banho-de-ouro-amarelo-18k-al01027600/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-51746",
+      "name": "Relógio Life Lovely Feminino em Couro Preto",
+      "category": "relogios",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/relogio-life-lovely-feminino-couro-preto-li00000079/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47718",
+      "name": "Caneta Esferográfica Vivara Prata e Rosé",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-prata-e-rose-ca00002360/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-51620",
+      "name": "Caneta Esferográfica Vivara Preta",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/vivara-preto-ca00002385/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-46010",
+      "name": "Caneta Esferográfica Vivara Preta",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-preta-ca00002346/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-56833",
+      "name": "Relógio Calvin Klein Sculpted Essentials Feminino em Aço Prateado 25100213",
+      "category": "relogios",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/relogio-calvin-klein-sculpted-essentials-feminino-em-aco-prateado-25100213-ck00000495/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-48803",
+      "name": "Anel Life Luna Gota em Prata 925 com Ametista",
+      "category": "aneis",
+      "price": 650.0,
+      "original_price": 650.0,
+      "url": "https://www.vivara.com.br/anel-life-luna-liso-gota-ametista-prata-al01003600/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49084",
+      "name": "Anel Life Love Corações em Prata 925 com Pedras Incolores",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/anel-life-love-iv-prata-coracoes-al00913500/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-56839",
+      "name": "Relógio Calvin Klein Sculpted Essentials Feminino em Aço Rosé 25100216",
+      "category": "relogios",
+      "price": 1250.0,
+      "original_price": 1250.0,
+      "url": "https://www.vivara.com.br/relogio-calvin-klein-sculpted-essentials-feminino-em-aco-rose-25100216-ck00000498/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-54344",
+      "name": "Anel Life Galaxy Coração em Prata 925",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/anel-life-galaxy-ii-coracao-em-prata-925-al01027700/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-49809",
+      "name": "Relógio Akium Feminino Prata e Laranja",
+      "category": "relogios",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/relogio-akium-feminino-prata-e-laranja-ak00003035/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-48307",
+      "name": "Relógio Tommy Hilfiger Simone Feminino em Borracha Azul 1782692",
+      "category": "relogios",
+      "price": 990.0,
+      "original_price": 990.0,
+      "url": "https://www.vivara.com.br/relogio-tommy-hilfiger-feminino-borracha-azul-1782692-to00004713/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-pulseiras-55543",
+      "name": "Pulseira Life Folhas em Prata 925",
+      "category": "pulseiras",
+      "price": 1090.0,
+      "original_price": 1090.0,
+      "url": "https://www.vivara.com.br/pulseira-life-folhas-ii-em-prata-925-pl00002193/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-51621",
+      "name": "Relógio Life Borracha Vinho",
+      "category": "relogios",
+      "price": 750.0,
+      "original_price": 750.0,
+      "url": "https://www.vivara.com.br/relogio-life-borracha-vinho-li00000071/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-46011",
+      "name": "Caneta Esferográfica Vivara Dourada",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-dourada-ca00002344/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-51617",
+      "name": "Caneta Esferográfica Vivara Branca",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/vivara-branco-ca00002388/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-54487",
+      "name": "Anel Life Lotus em Prata 925 com Pedras Azuis e Incolores",
+      "category": "aneis",
+      "price": 650.0,
+      "original_price": 650.0,
+      "url": "https://www.vivara.com.br/anel-lotus-em-prata-925-com-pedras-azuis-e-incolores-al09016100/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-46009",
+      "name": "Caneta Esferográfica Vivara Prateada",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/caneta-esferografica-vivara-prateada-ca00002345/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47132",
+      "name": "Anel Life Amor Místico Coração Vazado em Prata 925 com Pedras Azuis e Incolores",
+      "category": "aneis",
+      "price": 590.0,
+      "original_price": 590.0,
+      "url": "https://www.vivara.com.br/anel-life-amor-mistico-coracao-prata-cravejado-al00902400/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-49813",
+      "name": "Relógio Akium Feminino Prata e Verde",
+      "category": "relogios",
+      "price": 690.0,
+      "original_price": 690.0,
+      "url": "https://www.vivara.com.br/relogio-akium-feminino-prata-e-verde-ak00003036/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-51027",
+      "name": "Anel Life Basic em Prata 925 com Pedras Incolores",
+      "category": "aneis",
+      "price": 750.0,
+      "original_price": 750.0,
+      "url": "https://www.vivara.com.br/anel-life-basic-em-prata-925-com-pedras-incolores-al09005200/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-24675",
+      "name": "Anel Life Patuás Coração Paz e Amor Liga Rosé",
+      "category": "aneis",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/anel-life-patuas-coracao-paz-e-amor-liga-rose-al00085000/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-49822",
+      "name": "Relógio Life Coloridos Feminino Roxo",
+      "category": "relogios",
+      "price": 790.0,
+      "original_price": 790.0,
+      "url": "https://www.vivara.com.br/relogio-life-coloridos-feminino-roxo-li00000067/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-52096",
+      "name": "Caneta Vivara Latão Rosé Caneta Monog Viv Rose",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/caneta-vivara-latao-rose-caneta-monog-viv-rose-ca00002390/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-52107",
+      "name": "Caneta Vivara Latão Prateado Caneta Monog Viv Prata",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/caneta-vivara-latao-prateado-caneta-monog-viv-prata-ca00002392/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-46912",
+      "name": "Anel Life Butterfly em Prata 925 com Pedras Incolores",
+      "category": "aneis",
+      "price": 2190.0,
+      "original_price": 2190.0,
+      "url": "https://www.vivara.com.br/anel-life-butterfly-prata-cravejado-al00772500/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-52099",
+      "name": "Caneta Vivara Latão Dourado Caneta Monog Viv Dourada",
+      "category": "aneis",
+      "price": 450.0,
+      "original_price": 450.0,
+      "url": "https://www.vivara.com.br/caneta-vivara-latao-dourado-caneta-monog-viv-dourada-ca00002391/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-49466",
+      "name": "Anel Life Signo Touro em Prata 925 com Banho de Ouro Amarelo 18k e Pedras Incolores",
+      "category": "aneis",
+      "price": 390.0,
+      "original_price": 390.0,
+      "url": "https://www.vivara.com.br/anel-life-signos-touro-prata-banho-em-ouro-amarelo-cravejado-al01018400/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-51766",
+      "name": "Necessaire Porsche Design Polyester Reciclado Azul Ocl01007.006",
+      "category": "aneis",
+      "price": 2290.0,
+      "original_price": 2290.0,
+      "url": "https://www.vivara.com.br/necessaire-porsche-design-polyester-reciclado-azul-ocl01007006-pd00000049/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-aneis-47219",
+      "name": "Anel Life Masculino em Aço Preto",
+      "category": "aneis",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/anel-life-masculino-aco-preto-al00905900/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-colares_pingentes-47896",
+      "name": "Pingente Life Letra O em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "colares_pingentes",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/pingente-para-colar-life-letras-o-prata-com-banho-ouro-amarelo-el00006496/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-colares_pingentes-55073",
+      "name": "Pingente Life Viagens Balão em Prata 925 com Esmalte",
+      "category": "colares_pingentes",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/pingente-life-viagens-balao-em-prata-925-com-esmalte-el00007094/p",
+      "material": "prata",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-colares_pingentes-23060",
+      "name": "Pingente Life Mama Coração Mom em Prata 925 com Banho de Ouro Amarelo 18k",
+      "category": "colares_pingentes",
+      "price": 290.0,
+      "original_price": 290.0,
+      "url": "https://www.vivara.com.br/pingente-life-mom-coracao-prata-com-banho-ouro-amarelo-el00005806/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-50291",
+      "name": "Relógio Ducati Locman Masculino Automático Borracha Preta D120K01S-BKBKWRSRK",
+      "category": "relogios",
+      "price": 19950.0,
+      "original_price": 19950.0,
+      "url": "https://www.vivara.com.br/relogio-locman-preto-lo00001367/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-46977",
+      "name": "Relógio Tommy Hilfiger Feminino Aço Prateado 1782569",
+      "category": "relogios",
+      "price": 1190.0,
+      "original_price": 1190.0,
+      "url": "https://www.vivara.com.br/relogio-tommy-hilfiger-feminino-aco-1782569-to00004585/p",
+      "material": null,
+      "in_stock": true
+    },
+    {
+      "id": "vivara-relogios-51067",
+      "name": "Relógio Life Lovely Feminino Couro e Aço Vermelho",
+      "category": "relogios",
+      "price": 1090.0,
+      "original_price": 1090.0,
+      "url": "https://www.vivara.com.br/relogio-life-lovely-feminino-couro-e-aco-vermelho-li00000073/p",
+      "material": "ouro",
+      "in_stock": true
+    },
+    {
+      "id": "vivara-pulseiras-45078",
+      "name": "Pulseira Petit Infinito em Prata 925 com Topázios Incolores",
+      "category": "pulseiras",
+      "price": 950.0,
+      "original_price": 950.0,
+      "url": "https://www.vivara.com.br/pulseira-petit-infinito-em-prata-925-com-topazios-incolores-pu00016539/p",
+      "material": "prata",
+      "in_stock": true
+    }
+  ]
+}
