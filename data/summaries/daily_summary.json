@@ -26289,5 +26289,113 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "brands": {
+      "monte_carlo": {
+        "aneis": {
+          "all": {
+            "avg_price": 4212.41,
+            "median": 1690.0,
+            "count": 614
+          }
+        },
+        "brincos": {
+          "all": {
+            "avg_price": 3659.39,
+            "median": 2233.0,
+            "count": 633
+          }
+        },
+        "colares": {
+          "all": {
+            "avg_price": 1649.74,
+            "median": 1088.0,
+            "count": 214
+          }
+        },
+        "pulseiras": {
+          "all": {
+            "avg_price": 3134.39,
+            "median": 1719.5,
+            "count": 216
+          }
+        }
+      },
+      "pandora": {},
+      "vivara": {
+        "relogios": {
+          "outros": {
+            "avg_price": 1095.0,
+            "median": 1120.0,
+            "count": 12
+          },
+          "prata": {
+            "avg_price": 690.0,
+            "median": 690.0,
+            "count": 3
+          },
+          "ouro": {
+            "avg_price": 890.0,
+            "median": 890.0,
+            "count": 4
+          }
+        },
+        "pulseiras": {
+          "prata": {
+            "avg_price": 950.0,
+            "median": 950.0,
+            "count": 2
+          },
+          "ouro": {
+            "avg_price": 13190.0,
+            "median": 13190.0,
+            "count": 2
+          }
+        },
+        "colares_pingentes": {
+          "prata": {
+            "avg_price": 988.33,
+            "median": 1350.0,
+            "count": 6
+          },
+          "ouro": {
+            "avg_price": 2890.0,
+            "median": 2890.0,
+            "count": 1
+          }
+        },
+        "aneis": {
+          "prata": {
+            "avg_price": 407.14,
+            "median": 290.0,
+            "count": 7
+          },
+          "ouro": {
+            "avg_price": 2290.0,
+            "median": 540.0,
+            "count": 4
+          },
+          "outros": {
+            "avg_price": 465.0,
+            "median": 465.0,
+            "count": 2
+          }
+        },
+        "brincos": {
+          "prata": {
+            "avg_price": 1053.33,
+            "median": 770.0,
+            "count": 6
+          },
+          "ouro": {
+            "avg_price": 890.0,
+            "median": 890.0,
+            "count": 1
+          }
+        }
+      }
+    }
   }
 ]
